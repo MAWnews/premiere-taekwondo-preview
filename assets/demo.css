@@ -61,3 +61,5 @@ html { scroll-behavior: smooth; }
 }
 
 .elementor-109 .pt-copy { overflow-wrap: anywhere; }
+
+.elementor-widget-nav-menu .menu-item-60 > a .sub-arrow { display: none; }
